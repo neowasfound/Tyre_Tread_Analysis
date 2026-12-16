@@ -3,16 +3,16 @@
 
 # 🛞 Tyre Treatment Analysis
 
-### Does a spray-on coating actually reduce tyre wear?
+### Does a spray on coating actually reduce tyre wear?
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Design](https://img.shields.io/badge/Design-Randomised%20%26%20Blind-1B4332?style=for-the-badge)
 ![Result](https://img.shields.io/badge/Wear%20Reduction-~40%25-2D9C4A?style=for-the-badge)
 ![p-value](https://img.shields.io/badge/p--value-%3C%200.001-C9822B?style=for-the-badge)
 
-**30 cars. 4 tyres each. 5,112 car-days of data.**
+**30 cars. 4 tyres each. 5,112 car days of data.**
 
-We wanted to find out whether a spray-on tyre coating could actually make a difference. Here's what we found.
+We wanted to find out whether a spray on tyre coating could actually make a difference. Here's what we found.
 
 </div>
 
@@ -34,7 +34,7 @@ Cars with the coating lost about **40% less tread per kilometre** than cars with
 
 ## 📖 About the Project
 
-This was one of our first in-depth data analytics projects at university. We were given a dataset from a study that looked at whether a one-off spray-on coating could reduce tyre wear.
+This was one of our first in-depth data analytics projects at university. We were given a dataset from a study that looked at whether a one off spray on coating could reduce tyre wear.
 
 The study involved:
 
@@ -66,7 +66,7 @@ We broke this down into three objectives:
 
 ## 🧪 Experimental Design
 
-We worked with a two-group comparative experimental design.
+We worked with a two group comparative experimental design.
 
 - **Study type:** Randomised, blind experiment
 - **Experimental unit:** The car and its driver
@@ -124,9 +124,9 @@ We used a combination of exploratory analysis, hypothesis testing and regression
 
 | Check | Result | Verdict |
 |---|---|:-:|
-| Shapiro-Wilk, treated wear | W = 0.913, p = 0.152 | Normal |
-| Shapiro-Wilk, control wear | W = 0.952, p = 0.553 | Normal |
-| Shapiro-Wilk, regression residuals | W = 0.990, p = 0.993 | Normal |
+| Shapiro Wilk, treated wear | W = 0.913, p = 0.152 | Normal |
+| Shapiro Wilk, control wear | W = 0.952, p = 0.553 | Normal |
+| Shapiro Wilk, regression residuals | W = 0.990, p = 0.993 | Normal |
 | Levene's test | p = 0.488 | Equal variance |
 | Studentised residuals | ID28 (2.46), ID6 (-2.26) | No extreme outliers |
 
