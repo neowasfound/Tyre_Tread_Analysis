@@ -18,7 +18,7 @@ We wanted to find out whether a spray on tyre coating could actually make a diff
 
 ---
 
-## 🎯 The Short Version
+## 🎯
 
 **Yes, the treated tyres showed less wear.**
 
